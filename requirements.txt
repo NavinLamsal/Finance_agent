@@ -1,0 +1,22 @@
+# UI & Framework
+streamlit
+pandas
+tabulate
+
+# LangChain Core
+langchain
+langchain-community
+langchain-huggingface
+langchain-core   
+langchain-openai     
+
+# Local AI Support
+transformers
+sentence-transformers
+torch
+faiss-cpu
+
+# Document Processing
+pdfplumber
+pytesseract
+opencv-python

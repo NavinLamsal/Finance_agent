@@ -1,0 +1,32 @@
+# --- Python Virtual Environment ---
+.venv/
+venv/
+env/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.py[cod]
+
+# --- Financial Data (Privacy & Security) ---
+# This ensures your private bank statements never leave your machine
+data/
+*.pdf
+*.csv
+*.xlsx
+# If you keep test files in a specific folder:
+tests/sample_data/
+
+# --- Vector Database & AI Models ---
+# Don't upload the local database or downloaded models
+vector_store/db_faiss/
+.cache/
+huggingface/
+*.bin
+*.pkl
+
+# --- IDE & System Files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
