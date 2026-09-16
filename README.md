@@ -1,6 +1,4 @@
-To wrap everything up, here is a professional **README.md** tailored to your project. This is the "face" of your project—it explains your multi-agent architecture, the RAG pipeline, and how to get everything running locally with LM Studio.
 
----
 
 # 🏥 Financial Doctor AI
 
